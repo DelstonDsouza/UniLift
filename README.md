@@ -1,8 +1,8 @@
-# 🚗 UniList
+# 🚗 UniLift
 
-**Unilist** is a modern, real-time carpooling and ride-sharing platform designed primarily for students. It facilitates seamless connectivity between students who have transport (Riders) and those looking for a ride (Passengers), optimizing commute times and fostering a collaborative community.
+**UniLift** is a modern, real-time carpooling and ride-sharing platform designed primarily for students. It facilitates seamless connectivity between students who have transport (Riders) and those looking for a ride (Passengers), optimizing commute times and fostering a collaborative community.
 
-![Unilist Demo](https://img.shields.io/badge/Demo-Active-brightgreen)
+![UniLift Demo](https://img.shields.io/badge/Demo-Active-brightgreen)
 ![Tech Stack](https://img.shields.io/badge/Stack-MERN-blue)
 
 ---
@@ -54,8 +54,8 @@
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/DelstonDsouza/Unilistee.git
-cd Unilist
+git clone https://github.com/DelstonDsouza/UniLiftee.git
+cd UniLift
 ```
 
 ### 2. Backend Setup
@@ -95,7 +95,7 @@ npm run dev
 ## 📂 Project Structure
 
 ```
-Unilist/
+UniLift/
 ├── server/             # Express.js backend
 │   ├── models/        # Mongoose schemas
 │   ├── routes/        # API endpoints
