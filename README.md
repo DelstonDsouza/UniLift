@@ -1,4 +1,4 @@
-# 🚗 RideMate
+# 🚗 UniList
 
 **RideMate** is a modern, real-time carpooling and ride-sharing platform designed primarily for students. It facilitates seamless connectivity between students who have transport (Riders) and those looking for a ride (Passengers), optimizing commute times and fostering a collaborative community.
 
@@ -118,4 +118,3 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ---
 
-*Built with ❤️ for the student community.*
