@@ -1,8 +1,8 @@
 # 🚗 UniList
 
-**RideMate** is a modern, real-time carpooling and ride-sharing platform designed primarily for students. It facilitates seamless connectivity between students who have transport (Riders) and those looking for a ride (Passengers), optimizing commute times and fostering a collaborative community.
+**Unilist** is a modern, real-time carpooling and ride-sharing platform designed primarily for students. It facilitates seamless connectivity between students who have transport (Riders) and those looking for a ride (Passengers), optimizing commute times and fostering a collaborative community.
 
-![RideMate Demo](https://img.shields.io/badge/Demo-Active-brightgreen)
+![Unilist Demo](https://img.shields.io/badge/Demo-Active-brightgreen)
 ![Tech Stack](https://img.shields.io/badge/Stack-MERN-blue)
 
 ---
@@ -54,8 +54,8 @@
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/DelstonDsouza/ridemateee.git
-cd ridemate
+git clone https://github.com/DelstonDsouza/Unilistee.git
+cd Unilist
 ```
 
 ### 2. Backend Setup
@@ -95,7 +95,7 @@ npm run dev
 ## 📂 Project Structure
 
 ```
-RideMate/
+Unilist/
 ├── server/             # Express.js backend
 │   ├── models/        # Mongoose schemas
 │   ├── routes/        # API endpoints
